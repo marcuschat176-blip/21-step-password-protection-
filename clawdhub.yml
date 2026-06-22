@@ -1,0 +1,19 @@
+# clawdhub.yml — метаданные для публикации на ClawdHub
+name: 21-step-password-protocol
+description: "21-step password protection for critical files — defends against accidental/malicious deletion via chat"
+author: "marcuschat176-blip"
+tags:
+  - security
+  - password
+  - protection
+  - memory
+  - guard
+category: "security"
+version: "1.0.0"
+license: "MIT"
+min_openclaw_version: "1.0.0"
+instructions: |
+  1. Run install.sh to set your password
+  2. Add trigger rules to AGENTS.md (see SKILL.md)
+  3. Add hard rules to SOUL.md (see SKILL.md)
+  4. Edit ALLOWED_FILES in scripts/secure-edit.sh to match your paths
